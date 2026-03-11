@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Grade Manager (Java)
 
 A simple Java console application to manage student grades.
@@ -15,3 +16,7 @@ A simple Java console application to manage student grades.
 ## How to Run
 javac *.java
 java Main
+=======
+# first_project
+It is a Student Grade Calculation Project
+>>>>>>> 09b6eb5caebd310f8d9535989b7af624ea8375bf
